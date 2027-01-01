@@ -17,3 +17,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/audit_public_artifact.py
+      - run: python check_snapshot.py
